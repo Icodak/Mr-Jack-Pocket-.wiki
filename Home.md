@@ -2,7 +2,7 @@
 ![](https://github.com/Icodak/Mr-Jack-Pocket-/blob/main/jack%20pocket%20banner.png)
 
 # Suite des éléments à ajouter:
-## -Etape jeu fonctionnel--
+## --Etape jeu fonctionnel--
 - Mécanique de tours :
   1. Changer le comportement en fonction du premier joueur
   2. Utilisation des time tokens
