@@ -7,7 +7,6 @@
   1. Changer le comportement en fonction du premier joueur
   2. Utilisation des time tokens
   3. Changer les tokens en non utilisables si utilisés dans le tour actuel
-- Ajout d'un second DistrictType pour le verso des districts
 - Détection de victoire
 
 ## --Etape jeu ergonomique--
