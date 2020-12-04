@@ -3,11 +3,9 @@
 
 # Suite des éléments à ajouter:
 ## --Etape jeu fonctionnel--
-- Mécanique de tours :
-  1. Changer le comportement en fonction du premier joueur
-  2. Utilisation des time tokens
-  3. Changer les tokens en non utilisables si utilisés dans le tour actuel
-- Détection de victoire
+- Fix: visibleCharacters
+- Ne pas permettre une rotation d’un district déjà tourné durant le même tour
+- Adapter la rotation des districts pour que les détectives fassent face à un mur si souhaité au début de partie peu importe leur position et le type de district qu’ils ont en face d’eux
 
 ## --Etape jeu ergonomique--
 - Intégration graphique
